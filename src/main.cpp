@@ -9,6 +9,10 @@ static void print_usage(const char* prog_name) {
 }
 
 int main(int argc, char** argv) {
+    if (argc < 2) {
+        print_usage(argv[0]);
+        return EXIT_SUCCESS;
+    }
     bool verbose = false;
     bool mixed_reclen = false;
     std::string input_path, output_path;
